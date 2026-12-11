@@ -4,7 +4,7 @@
     "order": "Приказ Минобрнауки России от 31.08.2026 № 521",
     "total": 60,
     "cycleHours": 12,
-    "updatedAt": "2026-12-10T02:27:27",
+    "updatedAt": "2026-12-11T05:20:51",
     "source": "rsosh.ru и сайты олимпиад",
     "note": "Стартовый набор каталога; полный перечень формирует парсер по расписанию.",
     "verified": 0,
@@ -46,7 +46,7 @@
       "url": "https://olymp.hse.ru/",
       "sourceOk": true,
       "datesVerified": false,
-      "checkedAt": "2026-12-10T02:26:03"
+      "checkedAt": "2026-12-11T05:19:34"
     },
     {
       "id": "lomonosov",
@@ -86,7 +86,7 @@
       "url": "https://lomonosov-msu.ru/",
       "sourceOk": true,
       "datesVerified": false,
-      "checkedAt": "2026-12-10T02:26:07"
+      "checkedAt": "2026-12-11T05:19:37"
     },
     {
       "id": "pvg",
@@ -126,7 +126,7 @@
       "url": "https://pvg.mk.ru/",
       "sourceOk": true,
       "datesVerified": false,
-      "checkedAt": "2026-12-10T02:26:12"
+      "checkedAt": "2026-12-11T05:19:42"
     },
     {
       "id": "fiztech",
@@ -158,7 +158,7 @@
       "url": "https://olymp.mipt.ru/",
       "sourceOk": false,
       "datesVerified": false,
-      "checkedAt": "2026-12-10T02:26:17"
+      "checkedAt": "2026-12-11T05:19:47"
     },
     {
       "id": "rosatom",
@@ -193,7 +193,7 @@
       "url": "https://rosatom-olymp.ru/",
       "sourceOk": false,
       "datesVerified": false,
-      "checkedAt": "2026-12-10T02:26:28"
+      "checkedAt": "2026-12-11T05:19:58"
     },
     {
       "id": "kurchatov",
@@ -228,7 +228,7 @@
       "url": "https://kurchatov-olymp.ru/",
       "sourceOk": false,
       "datesVerified": false,
-      "checkedAt": "2026-12-10T02:26:36"
+      "checkedAt": "2026-12-11T05:20:06"
     },
     {
       "id": "spbu",
@@ -268,7 +268,7 @@
       "url": "https://olymp.spbu.ru/",
       "sourceOk": true,
       "datesVerified": false,
-      "checkedAt": "2026-12-10T02:26:45"
+      "checkedAt": "2026-12-11T05:20:14"
     },
     {
       "id": "step-budushchee",
@@ -302,7 +302,7 @@
       "url": "https://step.bmstu.ru/",
       "sourceOk": false,
       "datesVerified": false,
-      "checkedAt": "2026-12-10T02:26:49"
+      "checkedAt": "2026-12-11T05:20:18"
     },
     {
       "id": "nadezhda-energetiki",
@@ -335,7 +335,7 @@
       "url": "https://olymp.mpei.ru/",
       "sourceOk": false,
       "datesVerified": false,
-      "checkedAt": "2026-12-10T02:27:02"
+      "checkedAt": "2026-12-11T05:20:27"
     },
     {
       "id": "granit-nauki",
@@ -369,7 +369,7 @@
       "url": "https://olymp.spmi.ru/",
       "sourceOk": false,
       "datesVerified": false,
-      "checkedAt": "2026-12-10T02:27:12"
+      "checkedAt": "2026-12-11T05:20:37"
     },
     {
       "id": "yunye-talanty",
@@ -405,7 +405,7 @@
       "url": "https://olymp.psu.ru/",
       "sourceOk": true,
       "datesVerified": false,
-      "checkedAt": "2026-12-10T02:27:22"
+      "checkedAt": "2026-12-11T05:20:45"
     }
   ]
 }
